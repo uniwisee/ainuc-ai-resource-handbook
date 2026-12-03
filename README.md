@@ -379,6 +379,7 @@ AINUC®人工智能学习资源手册为使用者推荐了常见的学习资源�
 25. [Machine Learning is Fun! Adam Geitgey's Blog](https://medium.com/@ageitgey/)
 26. [Guide to Machine Learning](http://yerevann.com/a-guide-to-deep-learning/)
 27. [Deep Learning for Beginners](https://spandan-madan.github.io/DeepLearningProject/)
+28. [BotsTest](https://botstest.com/) - BotsTest 维护团队
 
 ## 数据集（Datasets）
 
